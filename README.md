@@ -8,6 +8,7 @@
 - **Build:** 1.0.20270630
 - **Compilação planejado:** 28 de Junho de 2027
 - **Lançamento planejado:** 28 de Agosto de 2027
+- **Fim do Suporte (End Of Life - EOL) da Versão 1.0:** 28 de Agosto de 2027
 - **Base:** Android 17
 - **Arquiteturas:** x86_64, ARM64 e RISC-V 64 bits (experimental)
 
